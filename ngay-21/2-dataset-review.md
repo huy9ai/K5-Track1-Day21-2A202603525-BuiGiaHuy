@@ -8,6 +8,7 @@ Tự đọc và tự giải từng ca từ `A01` đến `A24` trước khi đố
 | A09 | Gắn `NEEDS_REVIEW`, để trống `time` (phân vân giữa `22:00` và trống) | Giữ `time = ""`, xóa nhãn `NEEDS_REVIEW` | Tin nhắn đổi vé nêu cả giờ cũ (`06:00`) và giờ mới (`22:00`). Schema chỉ có 1 cột `time` nên để trống là rõ ràng nhất, tránh hiểu nhầm giữa giờ cũ và mới. |
 | A10 | Gắn `NEEDS_REVIEW`, `seat_type = ""` | Giữ `seat_type = ""`, xóa nhãn `NEEDS_REVIEW` | Khách đặt "2 giường dưới 2 giường trên", nhưng `seat_type` chỉ nhận `duoi`, `tren` hoặc trống. Đã thêm luật này vào bảng Output trong `1-task.md`. |
 | A13 | `from = ""`, `missing = from;time;seats` | Giữ nguyên sau khi kiểm lại | Dù nhà xe chỉ có tuyến HN đi Sa Pa, khách không nói điểm đi nên không được tự điền `Hà Nội`. |
+| A15 | Lệch cột CSV (dư 1 dấu phẩy làm `missing` bị trống, chữ `seats` nhảy sang `rationale`) | Xóa dấu phẩy thừa để `missing = seats` | Phát hiện khi kiểm tay kết quả chấm v1 ở Bước 4; sửa lại dataset và chấm lại v1. |
 
 ## Soát chéo 5 ca với bạn cùng bàn
 

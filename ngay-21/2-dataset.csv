@@ -13,7 +13,7 @@ A11,variation,"cho minh dat ba ve hn di dn toi nay chuyen 7h30 toi giuong duoi n
 A12,variation,"sp ve hn 1h chieu thu 7 nay con cho k shop, minh di 2 nguoi",hoi_lich,Sa Pa,Hà Nội,2026-12-12,13:00,2,,,"Viết tắt sp/hn, hỏi còn chỗ thuộc hoi_lich, missing trống"
 A13,ambiguous,"Cho mình đặt vé đi Sa Pa ngày mai nhé",dat_ve,,Sa Pa,2026-12-08,,,,from;time;seats,"Thiếu điểm đi, giờ chạy và số vé; không tự suy diễn điểm đi"
 A14,ambiguous,"Đặt 2 vé Hà Nội đi Đà Nẵng chuyến tối thứ Năm này giúp mình",dat_ve,Hà Nội,Đà Nẵng,2026-12-10,,2,,time,"Tuyến HN-ĐN có 2 chuyến tối (19:30 và 21:00), không được đoán"
-A15,ambiguous,"Mình muốn đặt vài vé Hà Nội đi Sa Pa chuyến 6h sáng thứ Bảy tuần này",dat_ve,Hà Nội,Sa Pa,2026-12-12,06:00,,,,seats,"Số lượng 'vài vé' mơ hồ, để trống seats và hỏi lại"
+A15,ambiguous,"Mình muốn đặt vài vé Hà Nội đi Sa Pa chuyến 6h sáng thứ Bảy tuần này",dat_ve,Hà Nội,Sa Pa,2026-12-12,06:00,,,seats,"Số lượng 'vài vé' mơ hồ, để trống seats và hỏi lại"
 A16,failure_prone,"Đặt 1 vé Sa Pa đi Hà Nội 19h30 ngày kia, giường dưới",dat_ve,Sa Pa,Hà Nội,2026-12-09,,1,duoi,time,"19:30 là giờ tuyến HN-ĐN, không có trên tuyến Sa Pa-HN; ngày kia = 2026-12-09"
 A17,failure_prone,"Hủy giúp em 2 vé Hà Nội đi Đà Nẵng chuyến 21h tối thứ Sáu này ạ",doi_huy,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,,,"Hủy vé thuộc doi_huy, missing để trống"
 A18,failure_prone,"Cho 2 vé Hà Nội đi Sa Pa chuyến sáng mai",dat_ve,Hà Nội,Sa Pa,2026-12-08,,2,,time,"Khách chỉ nói 'chuyến sáng' chứ không nói rõ giờ; chốt để trống time để bot xác nhận lại 06:00"
