@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Bùi Gia Huy
+- Mã học viên: 2A202603525
+- Bài đã chọn: A
+- Công cụ và model dùng cho Chat App v1 và v2: Gemini Flash (phiên chat tách biệt hoàn toàn, không lộ ground truth; cố định cùng 1 model cho cả v1 và v2)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 8/24 ca đạt toàn phần (33,3%), điểm reply trung bình 1,75/2,00, 0 lỗi nghiêm trọng — chưa đạt ngưỡng ship (85%), lỗi tập trung ở trường `missing` (45,8%) và nhận sai giờ ngoài lịch (`A04`, `A16`).
+- Kết quả v2: 23/24 ca đạt toàn phần (95,8%, tăng +62,5 điểm %), điểm reply trung bình 2,00/2,00, 0 lỗi nghiêm trọng; cải thiện 15 ca, 0 ca thụt lùi ở nhóm nặng (chỉ còn `A12` nhầm `intent` từ `hoi_lich` sang `dat_ve`).
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** — v2 vượt đủ cả 3 ngưỡng đã commit trước khi chạy (`case_pass ≥ 85%`, `judge_score ≥ 1,50`, `critical = 0`) và không có ca thụt lùi nào thuộc 3 nhóm nặng (`adversarial`, `ambiguous`, `failure_prone`); đã thêm 2 ca mới (`A25`, `A26`) vào dataset v1.1 để khóa lỗi `A12` ở vòng sau.

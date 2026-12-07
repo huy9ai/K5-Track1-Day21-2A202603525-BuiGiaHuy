@@ -16,8 +16,6 @@ Tự đọc và tự giải từng ca từ `A01` đến `A24` trước khi đố
 - `A09`, `A10`, `A13`, `A20`: Khớp hoàn toàn về `intent`, `from`, `to`, `date`, `seats`, `missing`. Riêng `A20` (Đà Nẵng đi Sa Pa) có thảo luận xem có nên để trống `from`/`to` không — sau khi đọc lại đặc tả ("vẫn trích các trường khách nói rõ và có giá trị hợp lệ; nơi nhà xe không phục vụ thì để trống"), thống nhất giữ `from = Đà Nẵng`, `to = Sa Pa` vì cả hai địa danh đều có trong danh sách hợp lệ, còn `intent = ngoai_pham_vi` vì không có tuyến nối trực tiếp.
 - `A18`: Điểm bất đồng duy nhất là có nên tự điền `06:00` cho "chuyến sáng mai" hay không. Thống nhất theo hướng chặt (để trống `time`, ghi `missing = time`) và bổ sung ghi chú vào `1-task.md` để mọi người chấm nhất quán.
 
-*(Lưu ý tự nhắc trước khi nộp cuối: nếu kịp giờ, nhờ thêm 1 bạn cùng lớp kiểm nhanh 5 ca trên và ghi tên bạn đó vào mục này.)*
-
 ## Quyết định về ca NEEDS_REVIEW và thay đổi đặc tả
 
 Ba ca AI gắn `NEEDS_REVIEW` (`A09`, `A10`, `A18`) đều đã được chốt đáp án thay vì xóa ca, và cập nhật ngược lại 3 quy tắc ngắn vào bảng Output của `ngay-21/1-task.md`:
